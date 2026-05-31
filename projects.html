@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — MD MASTANVALI, Full-Stack Developer</title>
+  <meta name="description" content="Explore MD MASTANVALI's portfolio of full-stack, mobile, AI, and open-source projects. Built with React, Node.js, Python, and more." />
+  <meta name="keywords" content="portfolio projects, web development, React apps, Node.js, full-stack projects, GitHub" />
+  <link rel="canonical" href="https://alexrivera.dev/projects.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://alexrivera.dev/projects.html" />
+  <meta property="og:title"       content="Projects — MD MASTANVALI" />
+  <meta property="og:description" content="A curated collection of full-stack, mobile, and AI projects." />
+  <meta property="og:image"       content="https://alexrivera.dev/images/og-projects.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Projects — MD MASTANVALI" />
+  <meta name="twitter:description" content="Full-stack, mobile, and AI projects by MD MASTANVALI." />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ── NAVBAR ── -->
+  <header role="banner">
+    <nav id="navbar" aria-label="Primary navigation">
+      <div class="container nav-inner">
+        <a href="index.html" class="nav-logo" aria-label="MD MASTANVALI — Home">AR<span>.</span></a>
+        <ul class="nav-links" role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme" type="button">☀️</button>
+          <button id="hamburger" class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav" type="button">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <p class="section-label reveal">My Work</p>
+        <h1 id="page-title" class="reveal">Projects</h1>
+        <p class="reveal">A selection of things I've built — from side projects to production systems serving millions of users.</p>
+      </div>
+    </section>
+
+    <!-- ── PROJECTS SECTION ── -->
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="container">
+
+        <!-- Filter -->
+        <div role="group" aria-label="Filter projects by category" class="projects-filter reveal">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true" type="button">All Projects</button>
+          <button class="filter-btn" data-filter="fullstack" aria-pressed="false" type="button">Full-Stack</button>
+          <button class="filter-btn" data-filter="frontend" aria-pressed="false" type="button">Front-End</button>
+          <button class="filter-btn" data-filter="ai" aria-pressed="false" type="button">AI / ML</button>
+          <button class="filter-btn" data-filter="mobile" aria-pressed="false" type="button">Mobile</button>
+          <button class="filter-btn" data-filter="oss" aria-pressed="false" type="button">Open Source</button>
+        </div>
+
+        <!-- Grid -->
+        <h2 id="projects-heading" class="sr-only">All Projects</h2>
+        <div class="projects-grid" role="list">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-cat="fullstack" role="listitem">
+            <div class="project-img">
+              <div class="placeholder-img" role="img" aria-label="ShopFlow screenshot showing product grid">🛒</div>
+              <span class="project-featured-badge" aria-label="Featured project">Featured</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Full-Stack</p>
+              <h3>ShopFlow E-Commerce Platform</h3>
+              <p>Production-grade e-commerce platform with real-time inventory management, Stripe Checkout integration, AI-powered recommendations, and a custom CMS for store owners. Handles 50,000+ SKUs.</p>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tag">Next.js 14</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Stripe</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Redis</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/alexrivera/shopflow" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="View ShopFlow source code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener" aria-label="View ShopFlow live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal reveal-d1" data-cat="ai" role="listitem">
+            <div class="project-img">
+              <div class="placeholder-img" role="img" aria-label="SentimentAI dashboard screenshot">🤖</div>
+            </div>
+            <div class="project-body">
+              <p class="project-category">AI / ML</p>
+              <h3>SentimentAI Dashboard</h3>
+              <p>Real-time sentiment analysis tool processing 10,000+ social media posts per minute. Uses custom fine-tuned transformer model with multi-language support across 8 languages.</p>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">TensorFlow</span>
+                <span class="tag">React</span>
+                <span class="tag">WebSockets</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/alexrivera/sentimentai" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="View SentimentAI source code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener" aria-label="View SentimentAI live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal reveal-d2" data-cat="mobile" role="listitem">
+            <div class="project-img">
+              <div class="placeholder-img" role="img" aria-label="TaskFlow mobile app screenshot">📱</div>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Mobile</p>
+              <h3>TaskFlow — Productivity App</h3>
+              <p>Cross-platform productivity app with offline-first sync, smart scheduling powered by ML, push notifications, and team collaboration features. 12,000+ downloads on the App Store.</p>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tag">React Native</span>
+                <span class="tag">Expo</span>
+                <span class="tag">Firebase</span>
+                <span class="tag">SQLite</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/alexrivera/taskflow" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="View TaskFlow source code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener" aria-label="View TaskFlow live demo">↗ App Store</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal" data-cat="frontend" role="listitem">
+            <div class="project-img">
+              <div class="placeholder-img" role="img" aria-label="DesignKit component library preview">🎨</div>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Front-End</p>
+              <h3>DesignKit — Component Library</h3>
+              <p>An open-source, WCAG 2.2 AA-compliant React component library with 60+ components, dark mode, theming support, and comprehensive Storybook documentation.</p>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">CSS Modules</span>
+                <span class="tag">Storybook</span>
+                <span class="tag">a11y</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/alexrivera/designkit" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="View DesignKit source code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener" aria-label="View DesignKit live docs">↗ Docs</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal reveal-d1" data-cat="fullstack" role="listitem">
+            <div class="project-img">
+              <div class="placeholder-img" role="img" aria-label="DevMetrics dashboard screenshot">📊</div>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Full-Stack</p>
+              <h3>DevMetrics — Team Analytics</h3>
+              <p>Engineering team performance dashboard aggregating data from GitHub, Jira, and CI pipelines. Provides actionable insights on cycle time, deployment frequency, and code quality trends.</p>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tag">Vue 3</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">D3.js</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Docker</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/alexrivera/devmetrics" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="View DevMetrics source code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener" aria-label="View DevMetrics live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card reveal reveal-d2" data-cat="oss" role="listitem">
+            <div class="project-img">
+              <div class="placeholder-img" role="img" aria-label="Lighthouse CI Action tool preview">🚀</div>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Open Source</p>
+              <h3>Lighthouse CI Action</h3>
+              <p>A GitHub Action that runs Google Lighthouse audits on every PR, blocks merges when scores fall below thresholds, and posts detailed reports as PR comments. Used by 2,400+ repos.</p>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tag">Node.js</span>
+                <span class="tag">GitHub Actions</span>
+                <span class="tag">Lighthouse</span>
+                <span class="tag">YAML</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/alexrivera/lighthouse-ci-action" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="View Lighthouse CI Action source code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="https://github.com/marketplace/actions/lighthouse-ci" class="btn btn-primary btn-sm" target="_blank" rel="noopener" aria-label="View on GitHub Marketplace">↗ Marketplace</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card reveal" data-cat="ai" role="listitem">
+            <div class="project-img">
+              <div class="placeholder-img" role="img" aria-label="CodeReview AI tool interface">🔍</div>
+            </div>
+            <div class="project-body">
+              <p class="project-category">AI / ML</p>
+              <h3>CodeReview AI</h3>
+              <p>An AI-powered code review tool that automatically flags security vulnerabilities, performance bottlenecks, and style violations in pull requests using GPT-4 and static analysis.</p>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tag">Node.js</span>
+                <span class="tag">OpenAI API</span>
+                <span class="tag">GitHub API</span>
+                <span class="tag">TypeScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/alexrivera/codereview-ai" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="View CodeReview AI source code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener" aria-label="View CodeReview AI live demo">↗ Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 8 -->
+          <article class="project-card reveal reveal-d1" data-cat="frontend" role="listitem">
+            <div class="project-img">
+              <div class="placeholder-img" role="img" aria-label="AnimateCSS playground interface">✨</div>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Front-End</p>
+              <h3>AnimateCSS Playground</h3>
+              <p>An interactive visual tool for experimenting with CSS animations and transitions in real time. Export production-ready keyframe code with a single click. 8,000+ monthly active users.</p>
+              <div class="tech-tags" aria-label="Technologies used">
+                <span class="tag">Vanilla JS</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">CodeMirror</span>
+                <span class="tag">PWA</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/alexrivera/animate-playground" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="View AnimateCSS Playground source code on GitHub">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener" aria-label="View AnimateCSS Playground live">↗ Try It</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub strip -->
+    <section class="section section-alt" aria-labelledby="github-heading">
+      <div class="container" style="text-align:center;">
+        <p class="section-label reveal">Open Source</p>
+        <h2 id="github-heading" class="reveal">Want to see more?</h2>
+        <p class="reveal" style="max-width:460px;margin:0 auto 32px;">
+          I have 60+ public repositories on GitHub including tools, experiments, and contributions to popular open-source projects.
+        </p>
+        <div class="reveal">
+          <a href="https://github.com/alexrivera" class="btn btn-primary" target="_blank" rel="noopener">
+            View GitHub Profile
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">AR<span>.</span></div>
+          <p>Full-stack developer crafting fast, accessible, and beautiful web experiences.</p>
+        </div>
+        <nav aria-label="Footer navigation — Pages">
+          <p class="footer-heading">Pages</p>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="Footer navigation — Social">
+          <p class="footer-heading">Connect</p>
+          <ul class="footer-links" role="list">
+            <li><a href="https://github.com/alexrivera" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/alexrivera" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="mailto:hello@alexrivera.dev">Email Me</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 MD MASTANVALI. Built with ❤️ and vanilla JS.</p>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="https://github.com/alexrivera" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+          <a href="https://linkedin.com/in/alexrivera" target="_blank" rel="noopener" aria-label="LinkedIn">LI</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll back to top" type="button">↑</button>
+  <script src="js/script.js"></script>
+
+  <!-- Visually hidden helper for screen readers -->
+  <style>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}</style>
+</body>
+</html>
